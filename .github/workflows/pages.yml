@@ -38,7 +38,7 @@ jobs:
             .dart_tool
           key: pub-${{ hashFiles('pubspec.lock') }}
       # --base-href has to match the repository name GitHub Pages serves under.
-      - run: flutter build web --release --base-href "/chanting/"
+      - run: flutter build web --release --base-href "/chanting-mobile/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: build/web

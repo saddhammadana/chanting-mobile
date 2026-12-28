@@ -1,6 +1,6 @@
 name: chanting
 description: Offline Buddhist prayer book app built with Flutter.
-repository: https://github.com/saddhammadana/chanting
+repository: https://github.com/saddhammadana/chanting-mobile
 # This is an app repository, not a reusable pub.dev package.
 publish_to: 'none'
 

@@ -51,7 +51,7 @@ Things a reviewer may ask about, and the honest answer to each:
 
 ## Privacy policy
 
-`https://saddhammadana.github.io/chanting/privacy.html` — served by the GitHub Pages
+`https://saddhammadana.github.io/chanting-mobile/privacy.html` — served by the GitHub Pages
 workflow from `web/privacy.html`, which deploys itself when that file changes on
 main. The privacy policy must be reachable **before** submitting, so run the
 `pages` workflow by hand if the URL 404s.
@@ -140,7 +140,7 @@ not user-to-user communication, and it carries no free text a user could write.
 | Contains ads       | No                                                                                             |
 | In-app purchases   | No                                                                                             |
 | Contact email      | saddhammadana@gmail.com                                                                        |
-| Website            | https://saddhammadana.github.io/chanting/                                                     |
+| Website            | https://saddhammadana.github.io/chanting-mobile/                                               |
 | Government app     | No                                                                                             |
 | Financial features | None                                                                                           |
 

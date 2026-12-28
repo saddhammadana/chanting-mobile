@@ -6,7 +6,7 @@ no backend service for normal use.
 ## Reporting a Vulnerability
 
 Report security or privacy issues privately, either through
-[GitHub's private vulnerability reporting](https://github.com/saddhammadana/chanting/security/advisories/new)
+[GitHub's private vulnerability reporting](https://github.com/saddhammadana/chanting-mobile/security/advisories/new)
 or by email:
 
 `saddhammadana@gmail.com`

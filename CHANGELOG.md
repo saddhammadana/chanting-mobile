@@ -81,4 +81,4 @@ Chanting (`th.chanting.app`, `CHANTING1.`) before anything was published, so no
 installed copy or shared code carries the old names. The Thai name สวดมนต์ is
 unchanged.
 
-[Unreleased]: https://github.com/saddhammadana/chanting/commits/main
+[Unreleased]: https://github.com/saddhammadana/chanting-mobile/commits/main

@@ -1,6 +1,6 @@
-# Chanting
+# Chanting Mobile
 
-[![ci](https://github.com/saddhammadana/chanting/actions/workflows/ci.yml/badge.svg)](https://github.com/saddhammadana/chanting/actions/workflows/ci.yml)
+[![ci](https://github.com/saddhammadana/chanting-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/saddhammadana/chanting-mobile/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Chanting is an offline Buddhist prayer-book app built with Flutter. Prayers are in
@@ -8,7 +8,7 @@ Pali, with Thai and English editions. It has no backend and no network dependenc
 for normal use. Prayer content, fonts, and the optional meditation bell are
 bundled with the app. It supports Android, iOS, Web, macOS, and Windows.
 
-**Web build:** https://saddhammadana.github.io/chanting/
+**Web build:** https://saddhammadana.github.io/chanting-mobile/
 
 <p>
   <img src=".github/screenshots/01-home.png" alt="Home screen" width="200">
@@ -118,4 +118,4 @@ Please read [Contributing](CONTRIBUTING.md) and the
 2. Run `flutter build appbundle --release`.
 
 Privacy policy:
-https://saddhammadana.github.io/chanting/privacy.html
+https://saddhammadana.github.io/chanting-mobile/privacy.html
