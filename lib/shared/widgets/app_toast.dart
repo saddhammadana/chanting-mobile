@@ -107,7 +107,7 @@ class _ToastPill extends StatelessWidget {
                   // flat silhouette: the artwork is white throughout and its
                   // petals differ only by a few points of alpha. Laying the
                   // white original over the tint leaves the colour showing at
-                  // the petal edges, which is how the mockup draws it.
+                  // the petal edges, which is how the artwork draws it.
                   child: ExcludeSemantics(
                     child: Stack(
                       children: [

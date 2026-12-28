@@ -16,8 +16,8 @@ BoxDecoration _cardDecoration(ThemeData theme) =>
       boxShadow: const [],
     );
 
-/// Landing page for receiving another device's prayer set, drawn from
-/// `design/mobile/icon/wait/02/Refined Thai prayer app screen.png`.
+/// Landing page for receiving another device's prayer set, drawn from the
+/// supplied design artwork.
 ///
 /// It only chooses the way in: a scan (or a picked QR image) goes straight
 /// to the received set's preview (`/playlists/preview`), and pasting reaches

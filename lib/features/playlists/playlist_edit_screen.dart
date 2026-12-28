@@ -23,10 +23,9 @@ import 'widgets/prayer_rows.dart';
 import 'widgets/saved_dialog.dart';
 import 'widgets/section_chips.dart';
 
-/// Creates a set, or edits one, drawn from
-/// `design/mobile/icon/wait/01/Thai Lotus Chant Set Builder.png` (the look)
-/// and screens 2 and 4 of `Thai chant app with clean lists.png` (the chosen
-/// tab and the success dialog). The widgets are in `widgets/`.
+/// Creates a set, or edits one, drawn from the supplied design artwork —
+/// the page's look, plus the chosen tab and the success dialog from the
+/// list artwork. The widgets are in `widgets/`.
 ///
 /// Everything is a draft until "บันทึกชุดสวด": leaving with changes asks
 /// first. The artwork's cover picture and "เปลี่ยนรูปภาพ" are left out: sets

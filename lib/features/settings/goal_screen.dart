@@ -25,7 +25,7 @@ const kGoalPresetMinutes = [5, 10, 15, 30];
 
 /// When you chant, on which days, and for how long.
 ///
-/// Laid out from `design/mobile/serene/Morning Chanting Goal Setup.png`. The
+/// Laid out from the supplied design artwork. The
 /// artwork's time-of-day row is a **picker for the slot being edited**, not a
 /// single choice: this app is built around ทำวัตรเช้า *and* ทำวัตรเย็น, so
 /// several reminders have to be able to be on at once. A tile carries a check

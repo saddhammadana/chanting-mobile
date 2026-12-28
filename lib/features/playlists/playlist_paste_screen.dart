@@ -9,8 +9,8 @@ import '../../theme/app_colors.dart';
 import 'playlist_share.dart';
 import 'share_page_parts.dart';
 
-/// Paste-a-code page for receiving a prayer set, drawn from
-/// `design/mobile/icon/wait/02/Thai prayer code paste screen.png`.
+/// Paste-a-code page for receiving a prayer set, drawn from the supplied
+/// design artwork.
 ///
 /// It only takes the code: once it decodes, "ดูชุดสวด" opens the received
 /// set's preview (`/playlists/preview`), the set page's own layout with

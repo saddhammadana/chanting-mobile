@@ -5,7 +5,7 @@ import '../../../theme/dashboard_tokens.dart';
 import '../share_page_parts.dart';
 
 /// Colours and decorations shared by the pieces of the create/edit page,
-/// drawn from `design/mobile/icon/wait/01/Thai Lotus Chant Set Builder.png`.
+/// drawn from the supplied design artwork.
 
 /// The page's flat ground. Flat rather than the share pages' radial glow,
 /// because the pinned header and tab band sit on it and must match it.

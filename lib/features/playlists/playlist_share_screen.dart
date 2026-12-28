@@ -18,8 +18,8 @@ import 'playlists_controller.dart';
 import 'qr_image_saver.dart';
 import 'share_page_parts.dart';
 
-/// Full page with a scannable QR card for one playlist, drawn from
-/// `design/mobile/icon/wait/01/Thai Prayer Collection QR Share.png`.
+/// Full page with a scannable QR card for one playlist, drawn from the
+/// supplied design artwork.
 ///
 /// The artwork's "แชร์ผ่าน" row (LINE, Facebook, …) is left out on purpose.
 /// "บันทึก QR Code" saves the whole card as an image — to Photos on a device,

@@ -29,8 +29,8 @@ bool get playlistScanSupported =>
 @visibleForTesting
 Future<List<String>?> Function({required bool fromFiles})? debugPickQrImage;
 
-/// QR scanner page for importing a playlist, drawn from
-/// `design/mobile/icon/wait/01/Elegant Thai QR Scanner Interface.png`.
+/// QR scanner page for importing a playlist, drawn from the supplied
+/// design artwork.
 ///
 /// When a valid code is found — by the camera, or in a picked image — the
 /// page pops with the raw code so the receive page can use the existing

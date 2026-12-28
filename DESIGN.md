@@ -126,7 +126,7 @@ A time or a duration is chosen on scroll wheels — hours and minutes side by si
 
 ### Iconography
 
-Material Symbols are the canonical functional family, normally outlined and amber with a restrained radial glow and cast shadow on Home. Derived transparent lotus, open-book, and Thai-corner artwork in `assets/images/` (one folder per feature, plus `shared/`) supplies the devotional identity; its source artwork remains in `design/mobile/`. Thai floral corners frame the head of a page that has an identity of its own — Home, the settings hub, the meditation timer, the prayer-set pages — and never sit inside a card; the Hero's lower-right watermark is lotus artwork, never the corner flourish. Every asset image uses the shared `AppAssetImage` owner, whose fallback is the supplied `image_not_found.png`. Icons that are not universally understood retain localized tooltips or adjacent labels.
+Material Symbols are the canonical functional family, normally outlined and amber with a restrained radial glow and cast shadow on Home. Derived transparent lotus, open-book, and Thai-corner artwork in `assets/images/` (one folder per feature, plus `shared/`) supplies the devotional identity; its source artwork is kept outside this repository. Thai floral corners frame the head of a page that has an identity of its own — Home, the settings hub, the meditation timer, the prayer-set pages — and never sit inside a card; the Hero's lower-right watermark is lotus artwork, never the corner flourish. Every asset image uses the shared `AppAssetImage` owner, whose fallback is the supplied `image_not_found.png`. Icons that are not universally understood retain localized tooltips or adjacent labels.
 
 ### Meditation reference treatment
 

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'app_colors.dart';
 
-/// Values measured off the dashboard artwork in `design/`, shared by every
+/// Values measured off the dashboard artwork, shared by every
 /// screen that uses its gold surfaces.
 ///
 /// They sit apart from [AppColors] because they are not palette entries: they

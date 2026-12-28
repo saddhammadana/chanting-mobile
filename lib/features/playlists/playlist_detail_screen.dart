@@ -21,8 +21,7 @@ import 'widgets/playlist_detail_frame.dart';
 // Other pages import the minutes label from here.
 export 'widgets/playlist_detail_stat.dart' show PrayerMinutes;
 
-/// One prayer set, drawn from
-/// `design/mobile/icon/wait/01/Buddhist Chanting Prayer Set Details copy.png`.
+/// One prayer set, drawn from the supplied design artwork.
 ///
 /// The artwork's parts that have no data behind them are left out rather
 /// than invented: a set has no tags or like count, and a prayer has no

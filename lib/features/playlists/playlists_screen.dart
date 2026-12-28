@@ -19,8 +19,7 @@ import 'widgets/edit_decorations.dart';
 import 'widgets/edit_header_app_bar.dart';
 import 'widgets/marked_spans.dart';
 
-/// "ชุดสวดของฉัน", drawn from
-/// `design/mobile/icon/wait/02/Thai Meditation Mantra Collection App copy.png`:
+/// "ชุดสวดของฉัน", drawn from the supplied design artwork:
 /// a "create" card over one card per set, in the set and edit pages' frame.
 ///
 /// A bottom-nav destination, so its header has no back button. The

@@ -4,9 +4,8 @@ import 'package:flutter/material.dart';
 
 import 'loading_indicator.dart';
 
-/// The lotus loader over the whole app while it starts, from
-/// `design/mobile/serene/21`: the lotus, the app's name, the loading line and
-/// the dots.
+/// The lotus loader over the whole app while it starts, from the supplied
+/// design artwork: the lotus, the app's name, the loading line and the dots.
 ///
 /// It sits between the platform's launch screen — which can only show a still
 /// lotus — and the first page, so the picture the user sees does not change

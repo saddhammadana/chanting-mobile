@@ -17,7 +17,7 @@ import 'widgets/settings_tile.dart';
 
 /// Everything about how a prayer looks while it is being read.
 ///
-/// Laid out from `design/mobile/serene/Thai Reader Settings Preview.png`: the
+/// Laid out from the supplied design artwork: the
 /// live sample first, then the settings that change it, in the order they
 /// change it — size, which layers show, spacing, paper, scrolling, screen.
 /// There is no save button because nothing here is deferred; every change is

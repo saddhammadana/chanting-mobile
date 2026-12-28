@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="ic_launcher_background">#FAF3E3</color>
-    <!-- Ground of the launch screen: the cream of design/mobile/serene/21. -->
+    <!-- Ground of the launch screen: the cream of the supplied design artwork. -->
     <color name="splash_background">#FDF7EA</color>
 </resources>

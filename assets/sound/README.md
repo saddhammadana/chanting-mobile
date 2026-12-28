@@ -40,9 +40,8 @@ license obligation.
 
 ## ambient/ — nature loops for the meditation timer
 
-Added October 2026 at the owner's request, from the session artwork
-`design/mobile/icon/wait/02/Serene Thai Meditation Countdown Session.png`
-("เสียงธรรมชาติ"). The loops are off by default; one plays only after the user
+Added October 2026 at the owner's request, from the meditation session
+artwork ("เสียงธรรมชาติ"). The loops are off by default; one plays only after the user
 picks it on the meditation screen.
 
 | Bundled file        | Original title            | Recorder         | Source                                                   | Segment used |
